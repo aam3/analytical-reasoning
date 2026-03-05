@@ -1,0 +1,8 @@
+{
+  "name": "analytical-reasoning",
+  "description": "Structured analytical reasoning and project planning framework. Includes phased planning workflows (discovery, data inventory, decomposition, component design), specialized agents (thinking agent, boundary manager, evaluator), and reasoning frameworks for analytical tasks.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alisabeth Marsteller"
+  }
+}
